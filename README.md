@@ -19,6 +19,7 @@
 **Backend**
 
 ![Backend](https://skillicons.dev/icons?i=nodejs,express,django,fastapi,python)
+
 **Database**
 
 ![Database](https://skillicons.dev/icons?i=mongodb,postgres,sqlite)
