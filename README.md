@@ -1,6 +1,6 @@
 # Hi, I'm Fitsum 👋
 
-### Full-Stack Developer | React, TypeScript, Node.js, Django, Solana
+### Full-Stack Developer | React, TypeScript, Node.js, Django, Python
 
 > I build software that simplifies work and everyday life. Not just tutorials, but systems people can actually use.
 
@@ -18,7 +18,7 @@
 
 **Backend**
 
-![Backend](https://skillicons.dev/icons?i=nodejs,express,django,fastapi)
+![Backend](https://skillicons.dev/icons?i=nodejs,express,django,fastapi, python)
 
 **Database**
 
