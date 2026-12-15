@@ -2,7 +2,6 @@
 
 ### Full-Stack Developer | React, TypeScript, Node.js, Django, Python
 
-> I build software. 
 
 ---
 
